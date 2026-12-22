@@ -1,0 +1,22 @@
+{
+  "code_sha256": "0dd57c0fded1c83dc2478f2dc1a96ae28562feb9db7f5299f39768a74c3a1871",
+  "config_sha256": "1851d6d7db029e5556526d1c13646cb98c682dc26cb8e823eeb1cf83f3531f9e",
+  "data_sha256": "1d6ce4536034a1bfb43cea58df2d019752ca6e9e8c3c25574c829d63598539d8",
+  "seed": 2026,
+  "period_hashes": {
+    "train": "a183bad5d2b2a8a7a85ff4f1fd1ff6c5cc38979312db410c2c308fe4dfc2ef15",
+    "valid_select": "1d9fb3bed120b87c99c5c8a3cabda7dde34e7244b4f1fe58d2ed0f084e90a089",
+    "valid_cal": "de281dfb4059292131b12824c12bda661e4c737671340d7caa7f20381ee2a039",
+    "valid_policy": "790c0fa9c64b27e15558da0457fe82305de73de2b0159d87a56b1d5d90a9222d",
+    "test": "487ece8ba028a1a911a809fa318cac31cb91ae9c2dab24a0e47e58099a153a4b",
+    "replay": "451cf5f0f1c385d5c99e64e7eeb917ef8ea3cc470abd17dbc5c928fb4c789ff8",
+    "update_train": "46ea849d547ec762608205fe24b1640ded5075585a3a1b7567881fedd45bdd2c",
+    "update_cal": "37ea1da3861e6f25ca167aa08b135526f55e1debae70ceeb53d6449a7373720d",
+    "update_policy": "90c0783a7f156d89a559a22d10a0094d7c5f9e35787191409baf64229ef91a71",
+    "update_gate": "c48b3491aadfd94e99216440585a2646d3566f8dfb308d7bfad5216dcb5e58eb"
+  },
+  "total_rows": 430000,
+  "intercept": -10.302154833065782,
+  "expected_train_prevalence": 0.005,
+  "serialization": "CSV UTF-8 LF, %.17g floats, one header per period; concatenation of periods in configuration order"
+}

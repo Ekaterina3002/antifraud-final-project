@@ -1,0 +1,15 @@
+{
+  "chosen": "linear",
+  "stable": "constant",
+  "selection": "minimum chronological quota-constrained cost on valid_select; simpler on exact ties",
+  "selected_on": "valid_select",
+  "threshold_fitted_on": "valid_policy",
+  "calibration": "isotonic on valid_cal",
+  "train_seconds": 0.5362434319995373,
+  "threshold_v1": 1.0000000000000002,
+  "threshold_v2": 0.07547169811320754,
+  "code_sha256": "0dd57c0fded1c83dc2478f2dc1a96ae28562feb9db7f5299f39768a74c3a1871",
+  "config_sha256": "1851d6d7db029e5556526d1c13646cb98c682dc26cb8e823eeb1cf83f3531f9e",
+  "data_sha256": "1d6ce4536034a1bfb43cea58df2d019752ca6e9e8c3c25574c829d63598539d8",
+  "seed": 2026
+}

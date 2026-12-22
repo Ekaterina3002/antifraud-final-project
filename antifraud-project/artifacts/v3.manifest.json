@@ -1,0 +1,27 @@
+{
+  "version": "v3",
+  "model_type": "Pipeline",
+  "artifact_sha256": "e895bd9d99bde938835e4bd42a409a648e42e654d58781567dc7896b803b0e0c",
+  "artifact_bytes": 1526,
+  "schema": "fraud-v1",
+  "feature_version": "snapshot-v1",
+  "features": [
+    "amount",
+    "age",
+    "payment",
+    "orders_1h",
+    "device_risk"
+  ],
+  "threshold": 0.2,
+  "fallback": "manual_review_if_capacity",
+  "monthly_cap": 3000,
+  "code_sha256": "0dd57c0fded1c83dc2478f2dc1a96ae28562feb9db7f5299f39768a74c3a1871",
+  "config_sha256": "1851d6d7db029e5556526d1c13646cb98c682dc26cb8e823eeb1cf83f3531f9e",
+  "data_sha256": "1d6ce4536034a1bfb43cea58df2d019752ca6e9e8c3c25574c829d63598539d8",
+  "seed": 2026,
+  "candidate_name": "linear",
+  "train_period": "train + replay + update_train; labels ready before update_cal",
+  "calibration_period": "update_cal",
+  "policy_period": "update_policy",
+  "n_train": 305000
+}

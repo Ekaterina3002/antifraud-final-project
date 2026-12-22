@@ -1,0 +1,54 @@
+{
+  "current": {
+    "n": 5000,
+    "positive": 31,
+    "reviews": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 31,
+    "cost": 248000,
+    "ap": 0.0062,
+    "brier": 0.006163122499999999,
+    "log_loss": 0.037843405375359664
+  },
+  "candidate": {
+    "n": 5000,
+    "positive": 31,
+    "reviews": 58,
+    "tp": 22,
+    "fp": 36,
+    "fn": 9,
+    "cost": 77400,
+    "ap": 0.49067135583114396,
+    "brier": 0.0041366563656237984,
+    "log_loss": 0.014620974857310613
+  },
+  "checks": {
+    "cost": true,
+    "brier": true,
+    "capacity": true,
+    "latency": true,
+    "technical": true,
+    "schema": true
+  },
+  "approved": true,
+  "action": "eligible_for_new_shadow_canary_not_auto_promotion",
+  "training_rows": 305000,
+  "benchmark": {
+    "optimized": true,
+    "n": 240,
+    "p50_ms": 1.7546195,
+    "p95_ms": 3.812074,
+    "max_ms": 33.582888,
+    "actual_rps": 20.24287261929507,
+    "scheduled_rps": 20,
+    "missed_schedule": 0,
+    "model_bytes": 2117,
+    "python_peak_bytes_20_requests": 17125,
+    "max_score_delta": 0.0
+  },
+  "evaluated_on": "update_gate",
+  "active_before": "v1",
+  "active_after": "v1",
+  "note": "Approval only permits new shadow/canary; no auto-promotion"
+}

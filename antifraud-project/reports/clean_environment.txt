@@ -1,0 +1,12 @@
+Using CPython 3.13.5 interpreter at: /opt/pyvenv/bin/python
+Creating virtual environment at: /tmp/antifraud-clean-env
+Activate with: source /tmp/antifraud-clean-env/bin/activate
+Using Python 3.13.5 environment at: /tmp/antifraud-clean-env
+  × No solution found when resolving dependencies:
+  ╰─▶ Because numpy was not found in the cache and you require numpy==2.3.5,
+      we can conclude that your requirements are unsatisfiable.
+
+      hint: Packages were unavailable because the network was disabled. When
+      the network is disabled, registry packages may only be read from the
+      cache.
+Exit: 1

@@ -1,0 +1,55 @@
+{
+  "baseline": {
+    "n": 40000,
+    "positive": 211,
+    "reviews": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 211,
+    "cost": 1688000,
+    "ap": 0.005275,
+    "brier": 0.005247279999999999,
+    "log_loss": 0.032937755370580815
+  },
+  "candidate": {
+    "n": 40000,
+    "positive": 211,
+    "reviews": 592,
+    "tp": 192,
+    "fp": 400,
+    "fn": 19,
+    "cost": 212000,
+    "ap": 0.5988788973309961,
+    "brier": 0.0028755620589659666,
+    "log_loss": 0.014920845269458574
+  },
+  "paired_savings_rub_per_order": 36.9,
+  "ci95_rub_per_order": [
+    31.938750000000002,
+    41.9845625
+  ],
+  "bootstrap_unit": "unique synthetic user/order; fixed realized chronological decisions",
+  "bootstrap_repeats": 400,
+  "constant": {
+    "n": 40000,
+    "positive": 211,
+    "reviews": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 211,
+    "cost": 1688000,
+    "ap": 0.005275,
+    "brier": 0.005247279999999999,
+    "log_loss": 0.032937755370580815
+  },
+  "no_review": {
+    "n": 40000,
+    "positive": 211,
+    "reviews": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 211,
+    "cost": 1688000
+  },
+  "uncalibrated_candidate_brier": 0.002851083319236186
+}

@@ -1,0 +1,6 @@
+{
+  "local_readiness": true,
+  "stable_p95_ms": 1.685143,
+  "candidate_p95_ms": 4.422363,
+  "synthetic_replay_independent": true
+}

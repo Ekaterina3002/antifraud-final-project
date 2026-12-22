@@ -1,0 +1,116 @@
+{
+  "seed": 2026,
+  "monthly_orders": 200000,
+  "history_orders": 200000,
+  "update_orders": 30000,
+  "quota": 0.015,
+  "monthly_cap": 3000,
+  "fn_cost": 8000,
+  "fp_cost": 150,
+  "label_days": 7,
+  "p95_limit_ms": 100,
+  "error_limit": 0.01,
+  "degraded_limit": 0.05,
+  "peak_rps": 20,
+  "bootstrap_repeats": 400,
+  "benchmark_repeats": 3,
+  "benchmark_requests": 80,
+  "splits": {
+    "train": [
+      "2026-01-01",
+      "2026-01-21"
+    ],
+    "valid_select": [
+      "2026-01-28",
+      "2026-02-04"
+    ],
+    "valid_cal": [
+      "2026-02-11",
+      "2026-02-18"
+    ],
+    "valid_policy": [
+      "2026-02-25",
+      "2026-03-04"
+    ],
+    "test": [
+      "2026-03-11",
+      "2026-03-21"
+    ],
+    "replay": [
+      "2026-03-28",
+      "2026-04-27"
+    ],
+    "update_train": [
+      "2026-05-04",
+      "2026-05-14"
+    ],
+    "update_cal": [
+      "2026-05-21",
+      "2026-05-26"
+    ],
+    "update_policy": [
+      "2026-06-02",
+      "2026-06-07"
+    ],
+    "update_gate": [
+      "2026-06-14",
+      "2026-06-19"
+    ]
+  },
+  "history_counts": [
+    90000,
+    30000,
+    20000,
+    20000,
+    40000
+  ],
+  "update_counts": [
+    15000,
+    5000,
+    5000,
+    5000
+  ],
+  "categories": [
+    "card",
+    "wallet",
+    "cash"
+  ],
+  "drift_psi": 0.1,
+  "canary_share": 0.05,
+  "min_window": 1000,
+  "error_streak": 2,
+  "generator": {
+    "amount_lognormal": [
+      7.5,
+      0.85
+    ],
+    "age_range": [
+      0,
+      1000
+    ],
+    "risk_beta": [
+      1.5,
+      5
+    ],
+    "payment_probs": [
+      0.65,
+      0.25,
+      0.1
+    ],
+    "previous_poisson": 0.7,
+    "recent_poisson": 0.35,
+    "late_probability": 0.2,
+    "special_probability": 0.025,
+    "update_special_probability": 0.035,
+    "replay_price_multiplier": 1.8
+  },
+  "predeclared_slices": [
+    "age<30",
+    "age>=30",
+    "wallet",
+    "risk>=0.65",
+    "orders_1h>=3"
+  ],
+  "selection": "minimum chronological quota-constrained cost on valid_select; simpler on exact ties",
+  "update_gate": "candidate cost <= current cost, Brier <= current + 0.001, p95 <= 100 ms, review cap respected"
+}

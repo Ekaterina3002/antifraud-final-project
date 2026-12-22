@@ -1,0 +1,20 @@
+test_compatibility (test_project.Contracts.test_compatibility) ... ok
+test_generated_point_in_time_parity (test_project.Contracts.test_generated_point_in_time_parity) ... ok
+test_http_and_schema (test_project.Contracts.test_http_and_schema) ... ok
+test_idempotence (test_project.Contracts.test_idempotence) ... ok
+test_late_event_does_not_change_prediction (test_project.Contracts.test_late_event_does_not_change_prediction) ... ok
+test_maturity (test_project.Contracts.test_maturity) ... ok
+test_missing_fields_and_numeric (test_project.Contracts.test_missing_fields_and_numeric) ... ok
+test_nearest_rank_and_psi (test_project.Contracts.test_nearest_rank_and_psi) ... ok
+test_parity_and_unknown_category (test_project.Contracts.test_parity_and_unknown_category) ... ok
+test_point_in_time (test_project.Contracts.test_point_in_time) ... ok
+test_quota_order (test_project.Contracts.test_quota_order) ... ok
+test_replay_integration (test_project.Contracts.test_replay_integration) ... ok
+test_rollback_two_windows_and_small (test_project.Contracts.test_rollback_two_windows_and_small) ... ok
+test_route_stability (test_project.Contracts.test_route_stability) ... ok
+test_timeout_and_capacity (test_project.Contracts.test_timeout_and_capacity) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.861s
+
+OK

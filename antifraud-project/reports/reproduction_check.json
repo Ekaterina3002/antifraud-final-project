@@ -1,0 +1,9 @@
+{
+  "first_full_run_code_sha256": "6a556a20c0c41c4646738b85b8b2dea64d776ec47336c2ba7f5aac77a68cea65",
+  "final_code_sha256": "0dd57c0fded1c83dc2478f2dc1a96ae28562feb9db7f5299f39768a74c3a1871",
+  "changes": "replay decision boundary aligned with next window; stable health includes degraded limit; added timestamp assertion to test. No changes to data generation, training, service or benchmark.",
+  "regenerated_data_sha256_matches": true,
+  "regenerated_cohort_summaries_match": true,
+  "benchmark_preserved_from_first_full_run": true,
+  "replay_rows": 200000
+}

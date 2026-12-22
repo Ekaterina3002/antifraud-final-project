@@ -1,0 +1,26 @@
+{
+  "version": "v1",
+  "model_type": "NoneType",
+  "artifact_sha256": "7788d9e44ccccb5e42bed9e39650ab3bfd986c44abcf4417a16ab687ac111e22",
+  "artifact_bytes": 530,
+  "schema": "fraud-v1",
+  "feature_version": "snapshot-v1",
+  "features": [
+    "amount",
+    "age",
+    "payment",
+    "orders_1h",
+    "device_risk"
+  ],
+  "threshold": 1.0000000000000002,
+  "fallback": "manual_review_if_capacity",
+  "monthly_cap": 3000,
+  "code_sha256": "0dd57c0fded1c83dc2478f2dc1a96ae28562feb9db7f5299f39768a74c3a1871",
+  "config_sha256": "1851d6d7db029e5556526d1c13646cb98c682dc26cb8e823eeb1cf83f3531f9e",
+  "data_sha256": "1d6ce4536034a1bfb43cea58df2d019752ca6e9e8c3c25574c829d63598539d8",
+  "seed": 2026,
+  "train_period": "train",
+  "calibration_period": "valid_cal",
+  "policy_period": "valid_policy",
+  "candidate_name": "constant"
+}

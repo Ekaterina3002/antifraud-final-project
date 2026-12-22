@@ -1,0 +1,13 @@
+{
+  "optimized": true,
+  "n": 240,
+  "p50_ms": 1.1187084999999999,
+  "p95_ms": 1.685143,
+  "max_ms": 11.646946,
+  "actual_rps": 20.24654926096486,
+  "scheduled_rps": 20,
+  "missed_schedule": 0,
+  "model_bytes": 650,
+  "python_peak_bytes_20_requests": 13544,
+  "max_score_delta": 0.0
+}
